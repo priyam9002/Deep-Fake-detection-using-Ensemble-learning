@@ -23,7 +23,7 @@ Their prediction probabilities are combined using **Soft Voting**, resulting in 
 ## 🏗️ Architecture
 
 <p align="center">
-<img src="figure.png" width="850">
+<img width="1536" height="1024" alt="ChatGPT Image Jul 19, 2026, 10_18_46 PM" src="https://github.com/user-attachments/assets/7bc75734-48ac-4bef-9262-dffcf20cc474" />
 </p>
 
 ---
@@ -214,9 +214,10 @@ B.Tech Computer Science and Engineering
 
 Thapar Institute of Engineering and Technology
 
-GitHub: https://github.com/your-username
+GitHub: https://github.com/priyam9002
 
-LinkedIn: https://linkedin.com/in/your-profile
+LinkedIn: https://www.linkedin.com/in/priyam-chaudhary-a9477b273/
+
 
 ---
 
